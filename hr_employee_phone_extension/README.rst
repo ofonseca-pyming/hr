@@ -96,6 +96,8 @@ Contributors
 
       -  Carolina Fernandez
 
+-  Óscar Fonseca / Extreme Micro S.L.
+
 Maintainers
 -----------
 
