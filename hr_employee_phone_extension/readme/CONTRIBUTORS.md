@@ -19,3 +19,5 @@
 - [Tecnativa](https://www.tecnativa.com):
 
   > - Carolina Fernandez
+
+- Óscar Fonseca / Extreme Micro S.L.

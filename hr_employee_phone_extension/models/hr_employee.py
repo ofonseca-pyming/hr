@@ -4,10 +4,10 @@
 from odoo import fields, models
 
 
-class HrEmployeeBase(models.AbstractModel):
-    """Enhance the features of the employee using Number details."""
+class HrEmployee(models.Model):
+    """Enhance employees with internal phone numbers."""
 
-    _inherit = "hr.employee.base"
+    _inherit = "hr.employee"
 
     internal_number = fields.Char(help="Internal phone number.")
     short_number = fields.Char(help="Short phone number.")
